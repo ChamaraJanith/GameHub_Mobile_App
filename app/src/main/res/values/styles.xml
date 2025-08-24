@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BottomNavTextInactive">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#888888</item>
+        <item name="android:fontFamily">roboto_slab_semibold</item>
+    </style>
+
+    <style name="BottomNavTextActive">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#00FF41</item>
+        <item name="android:fontFamily">roboto_slab_semibold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

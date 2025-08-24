@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background Circle -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#00FF41" />
+            <size android:width="160dp" android:height="160dp" />
+        </shape>
+    </item>
+
+    <!-- Inner Circle -->
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="#000000" />
+            <size android:width="120dp" android:height="120dp" />
+        </shape>
+    </item>
+
+    <!-- Center Icon -->
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="#FFD700" />
+            <size android:width="60dp" android:height="60dp" />
+        </shape>
+    </item>
+
+</layer-list>

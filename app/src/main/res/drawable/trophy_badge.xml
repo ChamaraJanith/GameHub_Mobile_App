@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Trophy Star Shape -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,50 L120,90 L160,90 L130,115 L140,155 L100,135 L60,155 L70,115 L40,90 L80,90 Z" />
+
+    <!-- Center Circle using path -->
+    <path
+        android:fillColor="#00FF41"
+        android:pathData="M100,60 A40,40 0 1,1 100,140 A40,40 0 1,1 100,60 Z" />
+
+</vector>
